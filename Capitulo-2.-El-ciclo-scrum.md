@@ -96,35 +96,44 @@ Determina el inicio de cada sprint, y en ellas se marcan las prioridades y neces
 Es conducida la reunión por el scrum master (o un desarrollador), y debe asistir el propietario del producto y los desarrolladores. La duración de la reunión es variable en función del volumen de trabajo o la complejidad de los elementos de la pila.
 
 Esta reunión debe dar respuesta a 3 cuestiones:
-1. ¿Por qué es valioso este sprint?
+
+**1. ¿Por qué es valioso este sprint?**
+
 El propietario del producto cuenta cómo el producto puede incrementar su valor.
 Esto determina cual es el objetivo del sprint
-2. ¿Qué se puede hacer en el sprint?
+
+**2. ¿Qué se puede hacer en el sprint?**
+
 Los desarrolladores establecen los elementos que van a realizar de la pila del producto.
 Con este proceso se pueden refinar los elementos de la pila que requieran de una mayor explicación.
-3. ¿Cómo se va a realizar el trabajo?
+
+**3. ¿Cómo se va a realizar el trabajo?**
+
 Los desarrolladores descomponen cada elemento de la pila en tareas que se pueden completar en un día de trabajo.
 
 Se recomienda separar la reunión en dos partes que duren el mismo tiempo, y con un descanso de por medio y al terminar la reunión se entregará el sprint.
 
-Precondiciones
-Están determinados y asignados los recursos disponibles para llevar a cabo el sprint.
-Están establecidas las historias de los usuarios en orden de prioridad en la pila del producto.
-Los desarrolladores poseen un conocimiento de la tecnologías empleadas que les permite realizar estimaciones y comprender los conceptos que plantea el propietario del producto.
+**Precondiciones**
 
-Entradas
-Pila del producto
-Producto desarrollado en los incrementos anteriores
-Velocidad en el último sprint
-Circunstancias de negocio, escenarios tecnológicos y valor que espera obtener el cliente.
+* Están determinados y asignados los recursos disponibles para llevar a cabo el sprint.
+* Están establecidas las historias de los usuarios en orden de prioridad en la pila del producto.
+* Los desarrolladores poseen un conocimiento de la tecnologías empleadas que les permite realizar estimaciones y comprender los conceptos que plantea el propietario del producto.
 
-Resultados
-Pila del sprint
-Duración del sprint y fecha de la reunión de revisión 
-Objetivo del sprint
-Definición de hecho para considerar terminado el sprint.
+**Entradas**
 
-Primera mitad: ¿por qué es valioso este sprint y qué se puede hacer en él?
+* Pila del producto
+* Producto desarrollado en los incrementos anteriores
+* Velocidad en el último sprint
+* Circunstancias de negocio, escenarios tecnológicos y valor que espera obtener el cliente.
+
+**Resultados**
+* Pila del sprint
+* Duración del sprint y fecha de la reunión de revisión 
+* Objetivo del sprint
+* Definición de hecho para considerar terminado el sprint.
+
+**Primera mitad: ¿por qué es valioso este sprint y qué se puede hacer en él?**
+
 El propietario del producto es la persona que va a realizar la presentación en esta mitad de la reunión, y va a exponer que necesita y que espera desarrollar en el siguiente sprint.
 Si la pila ha sufrido cambios se explican las causas que los han producido. 
 
@@ -133,86 +142,99 @@ Durante la reunión se pueden realizar preguntas, aclaraciones, o plantear suger
 
 Favoreciendo las ideas y añadiendo valor se replantean las historias de la pila y se define el “objetivo del sprint” que es una frase que resume cual es el valor que se va a entregar al cliente. Esta frase sirve para que el equipo comprenda y comparta la finalidad del trabajo y la toma de decisiones.
 
-Segunda mitad: ¿cómo se conseguirá el incremento? 
-Esta segunda parte es una reunión del equipo en la que los integrantes desglosan cada elemento de la pila en tareas y establece el tiempo y el esfuerzo requerido para realizar cada una de ellas
+**Segunda mitad: ¿cómo se conseguirá el incremento?**
+
+Esta segunda parte es una reunión del equipo en la que los integrantes desglosan cada elemento de la pila en tareas y establece el tiempo y el esfuerzo requerido para realizar cada una de ellas.
+
 Se establecen las prioridades para los primeros días y se asignan tratando de que la carga de trabajo sea lo más equilibrada posible.
 
-Funciones del scrum master durante la reunión de planificación del sprint
-Este scrum master será el moderador de la reunión y el responsable de:
-Realizar una reunión antes de cada sprint
-Asegurarse que la pila esté preparada
-Ayudar a mantener el diálogo
-Obtener un acuerdo entre propietarios y desarrolladores
-Explicar la visión al cliente
-Asegurarse de que se va a realizar una estimación del trabajo realista
-Asegurarse de que al acabar la reunión están determinados estos puntos:
-Los elementos de la pila que se van a ejecutar 
-El objetivo del sprint
-La pila del sprint con todas las tareas asignadas
-La duración del sprint y fecha de la reunión de revisión
-La “definición de hecho” que determina que el incremento esté determinado
+**Funciones del scrum master durante la reunión de planificación del sprint**
 
-SCRUM DIARIO
+Este scrum master será el moderador de la reunión y el responsable de:
+1. Realizar una reunión antes de cada sprint
+2. Asegurarse que la pila esté preparada
+3. Ayudar a mantener el diálogo
+4. Obtener un acuerdo entre propietarios y desarrolladores
+5. Explicar la visión al cliente
+6. Asegurarse de que se va a realizar una estimación del trabajo realista
+7. Asegurarse de que al acabar la reunión están determinados estos puntos:
+> * Los elementos de la pila que se van a ejecutar 
+> * El objetivo del sprint
+> * La pila del sprint con todas las tareas asignadas
+> * La duración del sprint y fecha de la reunión de revisión
+> * La “definición de hecho” que determina que el incremento esté determinado
+
+### SCRUM DIARIO
+
 Consiste en una reunión breve, de menos de 15 minutos, donde los desarrolladores establecen un plan para las 24 horas siguientes.
 
-Entrada
-Pila del sprint y gráfico de avances, información de la reunión anterior
-Información del avance de cada desarrollador
+**Entrada**
 
-Resultados
-Pila del sprint y gráfico de avances actualizados
+* Pila del sprint y gráfico de avances, información de la reunión anterior
+* Información del avance de cada desarrollador
 
-Formato de la reunión
+**Resultados**
+
+* Pila del sprint y gráfico de avances actualizados
+
+**Formato de la reunión**
 La reunión se realiza de pie frente al gráfico para que todo el mundo pueda compartir la información. 
+
 Cada miembro del equipo explica lo que ha conseguido realizar desde el último scrum diario y aquello va a hacer hasta el siguiente, y puede exponer los problemas que ha tenido.
+
 A medida que va avanzando la reunión se van marcando las tareas ya completadas y al final de la reunión se muestra el gráfico de avance del sprint con las actualizaciones.
 
 Los desarrolladores son los responsables de la reunión de comunicación entre el equipo, donde se comparte el estado del trabajo y el ritmo de avance. El scrum master solo es el responsable de las gestiones necesarias para resolver las posibles dificultades que surjan tras la reunión.
 
-REVISIÓN DEL SPRINT
+### REVISIÓN DEL SPRINT
+
 Es una reunión donde asiste todo el equipo scrum, y dura 1 o 2 horas.Se realiza al final del sprint para enseñar el incremento y recoger las sugerencias. 
 
 Los desarrolladores explican las historias que planificaron, las que han desarrollado y las que no, y los impedimentos que han encontrado. Esto es útil para que los interesados tengan unas expectativas realistas desde el inicio de la reunión.
 
+**Entrada**
+* Incremento terminado
 
-Entrada
-Incremento terminado
+**Resultado**
+* Feedback para el propietario que contiene el seguimiento del avance del proyecto e información de cómo mejorarlo.
 
-Resultado 
-Feedback para el propietario que contiene el seguimiento del avance del proyecto e información de cómo mejorarlo.
-
-Formato de la reunión
+**Formato de la reunión**
 Es una reunión informal, donde se deja ver el resultado de la iteración y puede incluirse documentación técnica o de usuario.
+
 Con la información obtenida el propietario podrá tratar las posibles modificaciones.
 
 Protocolos recomendados:
-Los desarrolladores plantean el objetivo del sprint y la lista de funcionalidades que se han conseguido y las que faltan por desarrollar.
-Demostrar el funcionamiento de lo construido. Se realizan sugerencias y preguntas con el fin de mejorar la visión del producto.
+1. Los desarrolladores plantean el objetivo del sprint y la lista de funcionalidades que se han conseguido y las que faltan por desarrollar.
+2. Demostrar el funcionamiento de lo construido. Se realizan sugerencias y preguntas con el fin de mejorar la visión del producto.
 
-RETROSPECTIVA DEL SPRINT
+### RETROSPECTIVA DEL SPRINT
 Es una reunión que se realiza después de la revisión de cada sprint, y antes de la reunión de planificación del siguiente. Su duración es de entre 1  a 3 horas.
+
 En esta reunión el equipo scrum reflexiona sobre su manera de trabajar e identifica puntos débiles y fuertes.
 
 El objetivo de la revisión del sprint consiste en analizar “qué” se está creando, el producto, y en la reunión retrospectiva se trata de centrarse en el marco de trabajo, en el “cómo”.
 
 Todo el equipo scrum participa en la reunión retrospectiva, incluyendo el propietario para que sea conocedor de los valores del scrum. Si no es así el scrum master debe actuar como facilitador para lograr su participación (la del propietario) ya que este puede aportar mucho valor para mantener el foco en lo que el cliente necesita.
 
-MEDICIÓN Y ESTIMACIÓN ÁGIL
+## MEDICIÓN Y ESTIMACIÓN ÁGIL
 El scrum tiene un objetivo y es producir el mayor valor posible de forma continua.
+
 Medir es algo costoso y debe servir a un propósito mayor para no convertirse en un fin en sí mismo, es por eso que cuantas menos métricas mejor.
 
 Las herramientas nos ayudan a planificar la duración del sprint , a marcar el ritmo de avance, a sincronizar equipos y a cerrar fechas. 
 
 Hay dos conceptos claves:
-No se mide el trabajo realizado, sino el que queda. 
-Se mide utilizando unidades relativas
+* No se mide el trabajo realizado, sino el que queda. 
+* Se mide utilizando unidades relativas
 
-¿CUANTO QUEDA?
+### ¿CUANTO QUEDA?
 Medir el trabajo puede ser necesario por dos razones: para poder registrar lo realizado o para estimar lo que se debe realizar. Ambos casos requieren de una unidad y un criterio de cuantificación objetivo. 
+
 Medir el trabajo ya realizado no conlleva una dificultad, pero medir el trabajo que falta si salen imprevistos o hay atajos no es tan exacto.
+
 Scrum mide el trabajo pendiente, para ello primero estima el esfuerzo y tiempo previstos y después determina el grado de avance del proyecto.
 
-UNIDADES RELATIVAS: PUNTOS DE HISTORIA
+### UNIDADES RELATIVAS: PUNTOS DE HISTORIA
 El trabajo que requiere completar un proyecto no se puede prever de forma absoluta. 
 Y en lo referido al tiempo, la forma de trabajar de las personas es difícil de medir de forma ágil, se prefiere emplear unidades relativas, la unidad de trabajo más habitual es el “punto” o “punto de historia”.
 
@@ -223,11 +245,14 @@ Los “puntos de historia” es una unidad relativa o abstracta, basada en algo 
 
 La velocidad en scrum es igual a la cantidad de trabajo realizado por el equipo en un sprint.
 Por ejemplo una velocidad igual a 150 puntos indica que el equipo realiza 150 puntos en cada sprint.
+
 A veces podemos encontrar sprints de diferentes duraciones, en estos casos podemos expresar la velocidad por unidad de tiempo en lugar de por sprint.
 Por ejemplo, la velocidad media del equipo es de X puntos por semana.
 
-TIEMPO REAL Y TIEMPO IDEAL
+### TIEMPO REAL Y TIEMPO IDEAL
 El tiempo ideal es el tiempo de trabajo en condiciones ideales sin distracciones ni impedimentos.
+
 Cuando se calcula el calendario de un sprint se estima el esfuerzo en “tiempo ideal”.
+
 Es importante ser consciente de la diferencia entre “tiempo ideal ” y el “tiempo real ” a la hora de estimar ya que saber diferenciar estos conceptos nos ayuda a organizarnos y a no plantearnos metas inalcanzables.
 

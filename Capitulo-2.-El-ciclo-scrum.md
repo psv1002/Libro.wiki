@@ -48,6 +48,7 @@ Los más extendidos son:
 * Gráfico de producto: analiza lo que se ha completado hasta el momento.
 * Definition of ready: considera si una historia de usuario puede ser dividida en mas tareas e incluida en el sprint.
 * Definition of done: considera si una parte del proyecto está terminada o no.
+
 ### PILA DEL PRODUCTO: LOS REQUISITOS DEL CLIENTE
 Es el inventario de mejoras, tecnología y corrección de errores. Las entradas de esta pila se llaman historias de usuario. Algún ejemplo es proporcionar archivos necesarios de ciertas fuentes.
 
@@ -60,6 +61,7 @@ Las tareas previas al sprint son la preparación, no consumirán mas del 10% de 
 Antes de que la historia sea seleccionada para el sprint, deben de estar de acuerdo los roles, y debe cumplir ciertos criterios para considerarla terminada.
 
 El objetivo de esta pila es visionar el estado del producto en un futuro, que ayuda al equipo a planificar el proyecto.
+
 ### PILA DEL SPRINT
 La pila del sprint es una lista que contiene todas las tareas para construir las historias de usuario de cada sprint. Para evitar problemas las historias se descomponen en tareas más pequeñas.
 
@@ -69,6 +71,16 @@ Solamente pueden modificar esta pila durante el sprint, los desarrolladores. Se 
 Esta pila debe incluir la lista de tareas, la persona que se encarga de cada una, el estado de cada tarea, y el esfuerzo que se requiere para completarla.
 
 Hay que registrar en la reunión diaria del sprint, el esfuerzo que queda. Además, se facilita la comunicación directa del equipo. Así, la pila del sprint marca un hito en el avance hacia la visión del producto.
+
+### INCREMENTO
+Es la parte del producto que se produce en un sprint y debe ser entregada al cliente.
+
+En scrum, cada elemento de la pila se refiere a funcionalidades entregables. Además, se produce un incremento por cada sprint.
+
+El primer sprint tiene objetivos necesarios para comenzar algunos proyectos, que implican trabajo de diseño.
+
+El objetivo del incremento es conseguir la calidad deseada del producto, y este no se considera terminado hasta que todo el equipo da el visto de "hecho".
+
 ## EVENTOS
 Aquí se explicarán las prácticas y actividades que forman la rutina de trabajo en scrum.
 * Sprint: es el núcleo de scrum, y todos los demás se establecen alrededor de él. En algunas ocasiones también se llama iteración). Se llama así a cada etapa de trabajo con un objetivo concreto. El trabajo se divide en sprints que tienen un plazo de tiempo fijo, al que se denominan “timeboxing” y permite así mantener el ritmo de avance

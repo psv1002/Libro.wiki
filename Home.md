@@ -1,16 +1,16 @@
 # INDICE
-## Introducción
+## 1. Introducción
 ### Agilidad
 ### El Manifiesto Ágil
 ### Desmontando la gestión de proyectos
 ### Diferenciando prácticas de principios y valores
-## El ciclo scrum
+## 2. El ciclo scrum
 ### Comprometidos e implicados
 ### Roles
 ### Artefactos
 ### Eventos
 ### Medición y estimación ágil
-## Principios y valores scrum
+## 3. Principios y valores scrum
 ### Principios
 ### Valores
 ### Las personas y sus roles

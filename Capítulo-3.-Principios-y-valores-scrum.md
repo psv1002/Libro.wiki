@@ -34,12 +34,12 @@ Para que los artefactos y eventos puedan desarrollar las prácticas, las persona
 ## ARTEFACTOS
 Facilitan el desarrollo de los principios ágiles. Cada cual asociado a uno o varios artefactos. 
 * **Pila del producto** (entrega de valor, desarrollo iterativo e incremental y operativa visible): centra los esfuerzos en las historias que aporten mayor valor. Hace posible el principio de desarrollo iterativo, puesto que este documento es variable, permite cambios en las historias y su prioridad. El propietario y el equipo comparten la misma visión del producto.
-* **Pila del sprint **(desarrollo iterativo e incremental y operativa visible): delimita el trabajo de un sprint para marcar el ritmo de avance. Sirve como herramienta de comunicación entre el equipo.
+* **Pila del sprint**(desarrollo iterativo e incremental y operativa visible): delimita el trabajo de un sprint para marcar el ritmo de avance. Sirve como herramienta de comunicación entre el equipo.
 * **Incremento** (entrega de valor): presentación de una parte del producto finalizada para usarse al final de cada sprint y comprobar si se está generando valor.
  
 ## EVENTOS
 Cada cual relacionado con uno o varios artefactos.
-* **Sprint **(mejora continua, desarrollo iterativo e incremental, ritmo de trabajo sostenible, operativa visible, cadencia y sincronización global): unidad básica de tiempo por la que se construye cada incremento, marca el pulso de avance y los retrasos en la entrega, permite la identificación temprana de impedimentos y predice las fechas de reuniones, entregas y sincronización. Facilita identificar hitos para mejorar la calidad del producto y los sistemas de trabajo.
+* **Sprint**(mejora continua, desarrollo iterativo e incremental, ritmo de trabajo sostenible, operativa visible, cadencia y sincronización global): unidad básica de tiempo por la que se construye cada incremento, marca el pulso de avance y los retrasos en la entrega, permite la identificación temprana de impedimentos y predice las fechas de reuniones, entregas y sincronización. Facilita identificar hitos para mejorar la calidad del producto y los sistemas de trabajo.
 * **Reunión de planificación del sprint** (entrega de valor): colaboración directa con el equipo y el propietario del producto.
 * **Scrum diario** (operativa visible) para compartir el estado del trabajo, colaborar, aportar ideas y resolver posibles problemas.
 * **Revisión del sprint** (entrega de valor y mejora continua): colaboración directa con el propietario del producto y sacar conclusiones con vista al siguiente sprint.
@@ -57,5 +57,6 @@ Tienen como finalidad dar forma a pilas de producto e historias de usuario, repr
 * **Técnicas a prueba de errores**: aplicar modos de trabajo que impidan la producción de errores, como las técnicas poka-yoke y los sistemas de control andon.
 * **Gráfico del producto o burn up:** herramienta de planificación propia del propietario del producto, que representa la evolución previsible sobre un diagrama cartesiano según la velocidad del equipo. El eje de ordenadas representa el esfuerzo estimado para construir las historias de la pila del producto, y el eje de abscisas el tiempo en sprints.
 * **Diagramas para retrospectivas**:
-* > El diagrama de espina representa las relaciones causa-efecto que actúan sobre un problema a analizar, representado en el eje central, en torno al cual se enumeran las posibles causas. Suele emplearse en la gestión de calidad.
-* > El diagrama de árbol se utiliza para alcanzar conclusiones positivas a partir del análisis de una situación problemática. Un ejemplo es el diagrama de Khurram Bhatti.
+1. > El diagrama de espina representa las relaciones causa-efecto que actúan sobre un problema a analizar, representado en el eje central, en torno al cual se enumeran las posibles causas. Suele emplearse en la gestión de calidad.
+
+1. > El diagrama de árbol se utiliza para alcanzar conclusiones positivas a partir del análisis de una situación problemática. Un ejemplo es el diagrama de Khurram Bhatti.

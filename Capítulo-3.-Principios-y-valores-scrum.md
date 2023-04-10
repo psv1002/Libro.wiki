@@ -33,13 +33,13 @@ Para que los artefactos y eventos puedan desarrollar las prácticas, las persona
 * **Scrum master**: mantiene el avance del equipo y garantiza que el marco scrum funcione. 
  
 ## ARTEFACTOS
-Facilitan el desarrollo de los principios ágiles. Cada cual asociado a uno o varios artefactos. 
+Facilitan el desarrollo de los principios ágiles. Cada cual asociado a uno o varios principios. 
 * **Pila del producto** (entrega de valor, desarrollo iterativo e incremental y operativa visible): centra los esfuerzos en las historias que aporten mayor valor. Hace posible el principio de desarrollo iterativo, puesto que este documento es variable, permite cambios en las historias y su prioridad. El propietario y el equipo comparten la misma visión del producto.
 * **Pila del sprint**(desarrollo iterativo e incremental y operativa visible): delimita el trabajo de un sprint para marcar el ritmo de avance. Sirve como herramienta de comunicación entre el equipo.
 * **Incremento** (entrega de valor): presentación de una parte del producto finalizada para usarse al final de cada sprint y comprobar si se está generando valor.
  
 ## EVENTOS
-Cada cual relacionado con uno o varios artefactos.
+Cada cual relacionado con uno o varios principios.
 * **Sprint**(mejora continua, desarrollo iterativo e incremental, ritmo de trabajo sostenible, operativa visible, cadencia y sincronización global): unidad básica de tiempo por la que se construye cada incremento, marca el pulso de avance y los retrasos en la entrega, permite la identificación temprana de impedimentos y predice las fechas de reuniones, entregas y sincronización. Facilita identificar hitos para mejorar la calidad del producto y los sistemas de trabajo.
 * **Reunión de planificación del sprint** (entrega de valor): colaboración directa con el equipo y el propietario del producto.
 * **Scrum diario** (operativa visible) para compartir el estado del trabajo, colaborar, aportar ideas y resolver posibles problemas.

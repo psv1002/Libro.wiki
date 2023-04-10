@@ -23,7 +23,8 @@ Son el soporte de la cultura de organización, los cuales potencian el desarroll
 * Confianza
 * Estructura desjerarquizada
 * Propósito común
-**En adición, el soporte directivo es clave para la empresa, de manera que se involucre y apoye a personas formadas y con recursos. 
+
+En adición, el soporte directivo es clave para la empresa, de manera que se involucre y apoye a personas formadas y con recursos. 
 
 ## LAS PERSONAS Y SUS ROLES
 Para que los artefactos y eventos puedan desarrollar las prácticas, las personas deben asumir los principios ágiles. Las características imprescindibles son el talento, el compromiso y la conciencia de su responsabilidad. Destacan tres roles: 
